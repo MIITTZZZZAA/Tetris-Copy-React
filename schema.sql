@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS scores (
+  id INTEGER PRIMARY KEY,
+  name TEXT NOT NULL,
+  score INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS ranking ON scores(score DESC,id ASC);

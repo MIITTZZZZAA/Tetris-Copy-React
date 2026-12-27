@@ -1,0 +1,7 @@
+{
+  "name":"cascade-puzzle",
+  "main":"worker.js",
+  "compatibility_date":"2026-04-01",
+  "assets":{"directory":"./dist"},
+  "d1_databases":[{"binding":"DB","database_name":"cascade-scores","database_id":"00000000-0000-0000-0000-000000000000"}]
+}

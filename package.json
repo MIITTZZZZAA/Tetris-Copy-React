@@ -1,0 +1,1 @@
+{"name":"straturi","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build","test":"node --test","local":"npm run build && wrangler dev","deploy":"npm run build && wrangler deploy"},"dependencies":{"react":"^19.2.0","react-dom":"^19.2.0"},"devDependencies":{"vite":"^7.3.0","wrangler":"^4.60.0"}}
